@@ -1,0 +1,88 @@
+:root {
+  --bg-desk: #f3eadf;
+  --bg-desk-open: #efe3d5;
+  --paper: #fffbf2;
+  --paper-warm: #f8efe1;
+  --paper-edge: #d8c3a8;
+  --vermilion: #9f2526;
+  --vermilion-deep: #6b1518;
+  --vermilion-soft: #b83735;
+  --redpanda: #c95b2b;
+  --gold: #c49234;
+  --gold-bright: #e7be62;
+  --gold-pale: #f8e5b2;
+  --cobalt: #204589;
+  --jade-back: #1f6b53;
+  --jade-deep: #134a39;
+  --ink: #31221c;
+  --ink-soft: #6a5347;
+  --ink-muted: #8a7263;
+  --line: rgba(124, 83, 56, 0.2);
+
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-latin: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--bg-desk);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-width: 0;
+  overflow-x: clip;
+  background: var(--bg-desk);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+button,
+a {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+img {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--vermilion);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: rgba(159, 37, 38, 0.2);
+  color: var(--vermilion-deep);
+}
+
+figure,
+p,
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}

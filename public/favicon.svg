@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a8272a"/>
+      <stop offset="100%" stop-color="#691418"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde395"/>
+      <stop offset="100%" stop-color="#d89d2f"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ef7a2c"/>
+      <stop offset="100%" stop-color="#c4471b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crimson lacquer rounded badge -->
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <rect x="6" y="6" width="116" height="116" rx="24" fill="none" stroke="#f0c766" stroke-width="2.6" stroke-opacity="0.72"/>
+
+  <!-- Golden birthday crown -->
+  <path d="M40 37L46 19L58 29L64 14L70 29L82 19L88 37Z" fill="url(#gold)" stroke="#68171a" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="46" cy="17" r="3" fill="#fff4cf"/>
+  <circle cx="64" cy="12" r="3.4" fill="#fff4cf"/>
+  <circle cx="82" cy="17" r="3" fill="#fff4cf"/>
+
+  <!-- Cute red panda ears -->
+  <path d="M24 54C20 35 35 28 48 41Z" fill="url(#fur)" stroke="#fff7e8" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M29 50C27 40 36 36 43 43Z" fill="#fff6ea"/>
+  <path d="M104 54C108 35 93 28 80 41Z" fill="url(#fur)" stroke="#fff7e8" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M99 50C101 40 92 36 85 43Z" fill="#fff6ea"/>
+
+  <!-- Fluffy red panda head -->
+  <ellipse cx="64" cy="76" rx="41" ry="34" fill="url(#fur)" stroke="#fff7e8" stroke-width="3.2"/>
+
+  <!-- White cheek patches -->
+  <ellipse cx="38" cy="84" rx="14" ry="12" fill="#fff7ec"/>
+  <ellipse cx="90" cy="84" rx="14" ry="12" fill="#fff7ec"/>
+
+  <!-- White eyebrows -->
+  <ellipse cx="50" cy="60" rx="7.5" ry="4.5" transform="rotate(-14 50 60)" fill="#fff7ec"/>
+  <ellipse cx="78" cy="60" rx="7.5" ry="4.5" transform="rotate(14 78 60)" fill="#fff7ec"/>
+
+  <!-- Dark russet tear-stripe eye markings -->
+  <path d="M41 68C45 64 53 65 54 73C55 81 51 92 44 92C38 92 37 74 41 68Z" fill="#4f1c16"/>
+  <path d="M87 68C83 64 75 65 74 73C73 81 77 92 84 92C90 92 91 74 87 68Z" fill="#4f1c16"/>
+
+  <!-- Sparkly cute eyes -->
+  <circle cx="48" cy="73" r="4.6" fill="#23120f"/>
+  <circle cx="46.6" cy="71.5" r="1.7" fill="#ffffff"/>
+  <circle cx="80" cy="73" r="4.6" fill="#23120f"/>
+  <circle cx="78.6" cy="71.5" r="1.7" fill="#ffffff"/>
+
+  <!-- White muzzle + cute nose & smile -->
+  <ellipse cx="64" cy="88" rx="17" ry="13" fill="#fff8ee"/>
+  <ellipse cx="64" cy="82" rx="6.5" ry="4.5" fill="#291713"/>
+  <path d="M56 91C59 95 62 94 64 90C66 94 69 95 72 91" fill="none" stroke="#3c2019" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
